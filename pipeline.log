@@ -1,0 +1,44 @@
+[2026-03-13 10:30:22] INFO     scrapers.flashscore_scraper — [flashscore] Parsed 2 matches from page
+[2026-03-13 10:30:22] INFO     scrapers.flashscore_scraper — [flashscore] Parsed 1 matches from page
+[2026-03-13 10:30:22] INFO     scrapers.flashscore_scraper — [flashscore] Total raw records: 3
+[2026-03-13 10:30:22] INFO     pipeline.normalizer — Normalized 3/3 records
+[2026-03-13 15:38:45] INFO     scheduler.job_runner — Scheduler configured:
+[2026-03-13 15:38:45] INFO     scheduler.job_runner —   • Flashscore scraper  → every 5 minutes
+[2026-03-13 15:38:45] INFO     scheduler.job_runner —   • TheSportsDB API     → every 60 minutes
+[2026-03-13 15:38:45] INFO     scheduler.job_runner — Running all jobs immediately (catch-up mode)
+[2026-03-13 15:38:45] INFO     scheduler.job_runner — [JOB] Starting flashscore scrape
+[2026-03-13 15:38:45] INFO     pipeline.ingester — MongoDB connected → sports_pipeline
+[2026-03-13 15:38:45] INFO     scrapers.flashscore_scraper — [flashscore] Parsed 2 matches from page
+[2026-03-13 15:38:45] INFO     scrapers.flashscore_scraper — [flashscore] Parsed 1 matches from page
+[2026-03-13 15:38:45] INFO     scrapers.flashscore_scraper — [flashscore] Total raw records: 3
+[2026-03-13 15:38:45] INFO     pipeline.normalizer — Normalized 3/3 records
+[2026-03-13 15:38:45] INFO     pipeline.ingester — Upserted 3 matches → 3 new, 0 updated
+[2026-03-13 15:38:45] INFO     scheduler.job_runner — [JOB] flashscore complete — {'inserted': 3, 'modified': 0, 'errors': 0}
+[2026-03-13 15:38:45] INFO     scheduler.job_runner — [JOB] Starting thesportsdb API ingest
+[2026-03-13 15:38:45] INFO     api_clients.sportsdb_client — [thesportsdb] Fixtures for league 4328: 15
+[2026-03-13 15:38:45] INFO     pipeline.normalizer — Normalized 15/15 records
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Burnley' (best score: 43% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Nottingham Forest' (best score: 62% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Bournemouth' (best score: 43% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'West Ham' (best score: 40% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Brighton' (best score: 47% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Luton' (best score: 43% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Everton' (best score: 50% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Fulham' (best score: 40% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Sheffield United' (best score: 61% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Crystal Palace' (best score: 50% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Newcastle' (best score: 42% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Aston Villa' (best score: 44% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Brentford' (best score: 48% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Wolves' (best score: 40% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Nottingham Forest' (best score: 62% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Sheffield United' (best score: 61% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Fulham' (best score: 40% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Brentford' (best score: 48% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Bournemouth' (best score: 43% < threshold 85)
+[2026-03-13 15:38:45] WARNING  pipeline.entity_matcher — No entity match for 'Newcastle' (best score: 42% < threshold 85)
+[2026-03-13 15:38:45] INFO     pipeline.ingester — Upserted 15 matches → 15 new, 0 updated
+[2026-03-13 15:38:45] INFO     scheduler.job_runner — [JOB] thesportsdb complete — {'inserted': 15, 'modified': 0, 'errors': 0}
+[2026-03-13 15:38:45] INFO     scheduler.job_runner — Scheduler running — press Ctrl+C to stop
+[2026-03-13 15:38:57] INFO     scheduler.job_runner — Shutdown signal received — stopping scheduler
+[2026-03-13 15:38:57] INFO     pipeline.ingester — MongoDB connection closed
